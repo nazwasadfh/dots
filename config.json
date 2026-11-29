@@ -89,7 +89,7 @@
       "nextId": 2,
       "primaryId": 1,
       "radius": 30,
-      "tree": "{\"t\":\"leaf\",\"id\":1,\"img\":\"/home/imfl/Obrazy/Wallpapers/img_0946.jpg\"}"
+      "tree": "{\"t\":\"leaf\",\"id\":1,\"img\":\"/home/imfl/Photos/wall.jpg\"}"
     },
     "enableWallpaperPreview": false,
     "hideWhenFullscreen": true,
@@ -97,7 +97,7 @@
       "pauseBelowPercent": 0,
       "pauseOnBattery": false
     },
-    "lockWall": "/home/imfl/Obrazy/Wallpapers/GRKhVw7acAALFuA.jpg",
+    "lockWall": "/home/imfl/Photos/wall.jpg",
     "parallax": {
       "autoVertical": false,
       "enableSidebar": true,
