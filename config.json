@@ -32,7 +32,7 @@
     },
     "palette": {
       "accentColor": "",
-      "namedScheme": "",
+      "namedScheme": "gruvbox",
       "namedSchemePrimary": "",
       "namedSchemeSecondary": "",
       "type": "auto"
@@ -64,7 +64,7 @@
     "networkEthernet": "kcmshell6 kcm_networkmanagement",
     "taskManager": "plasma-systemmonitor --page-name Processes",
     "terminal": "kitty -1",
-    "update": "kitty -1 --hold=yes fish -i -c 'blitz update'",
+    "update": "kitty -1 --hold=yes fish -i -c 'garuda-update'",
     "volumeMixer": "~/.config/hypr/hyprland/scripts/launch_first_available.sh \"pavucontrol-qt\" \"pavucontrol\""
   },
   "audio": {
@@ -89,7 +89,7 @@
       "nextId": 2,
       "primaryId": 1,
       "radius": 30,
-      "tree": "{\"t\":\"leaf\",\"id\":1,\"img\":\"/home/imfl/Photos/wall.jpg\"}"
+      "tree": "{\"t\":\"leaf\",\"id\":1,\"img\":\"/home/imfl/Obrazy/Wallpapers/img_0946.jpg\"}"
     },
     "enableWallpaperPreview": false,
     "hideWhenFullscreen": true,
@@ -97,7 +97,7 @@
       "pauseBelowPercent": 0,
       "pauseOnBattery": false
     },
-    "lockWall": "/home/imfl/Photos/wall.jpg",
+    "lockWall": "/home/imfl/Obrazy/Wallpapers/GRKhVw7acAALFuA.jpg",
     "parallax": {
       "autoVertical": false,
       "enableSidebar": true,
@@ -112,9 +112,9 @@
     "showSnapLines": true,
     "splitRatio": "25",
     "splitSide": "right",
-    "thumbnailPath": "",
+    "thumbnailPath": "/home/imfl/.config/hypr/custom/scripts/mpvpaper_thumbnails/eye-of-yhwh.lwall.png",
     "wallpaperAnimation": "dissolve",
-    "wallpaperPath": "/home/imfl/Photos/wall.jpg",
+    "wallpaperPath": "/home/imfl/.local/revolt-os/wallpapers-live/eye-of-yhwh.lwall",
     "widgets": {
       "blurRadius": 64,
       "blurWidgets": false,
@@ -177,7 +177,7 @@
       },
       "customImage": {
         "enable": true,
-        "path": "/home/imfl/Photos/custom.png",
+        "path": "/home/imfl/wpapermgr/data/custom.png",
         "placementStrategy": "free",
         "shape": "Gem",
         "size": 350.20703125,
@@ -240,7 +240,7 @@
         "vertical": false,
         "x": 1488,
         "y": 60,
-        "z": 145
+        "z": 152
       },
       "shadow": true,
       "sticker": {
@@ -709,7 +709,7 @@
   "screenRecord": {
     "microphone": false,
     "savePath": "/home/imfl/Wideo/rec",
-    "systemAudio": false
+    "systemAudio": true
   },
   "screenSnip": {
     "savePath": ""
