@@ -31,8 +31,8 @@
       "title": "Google Sans Flex"
     },
     "palette": {
-      "accentColor": "",
-      "namedScheme": "gruvbox",
+      "accentColor": "#d79921",
+      "namedScheme": "",
       "namedSchemePrimary": "",
       "namedSchemeSecondary": "",
       "type": "auto"
@@ -43,7 +43,7 @@
       "contentTransparency": 0.57,
       "enable": true
     },
-    "uiBackground": "themed",
+    "uiBackground": "oled",
     "wallpaperTheming": {
       "enableAppsAndShell": true,
       "enableQtApps": true,
