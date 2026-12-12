@@ -47,7 +47,7 @@ hl.config({
 
 	misc = {
 		focus_on_activate = false,
-		vrr = 1,
+		vrr = 2,
 		disable_splash_rendering = false,
 		disable_hyprland_logo = true,
 		animate_manual_resizes = false,
