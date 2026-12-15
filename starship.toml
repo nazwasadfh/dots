@@ -12,7 +12,7 @@ style_user = "bold red"
 # Second param
 [hostname]
 disabled = false
-format = "[$hostname](red bg:black bold) on [BlitzLinus](bold cyan italic bg:black) in "
+format = "[$hostname](red bg:black bold) on [Revolted](bold cyan italic bg:black) in "
 ssh_only = false
 #style = "bg:magenta fg:red"
 #trim_at = "-"
